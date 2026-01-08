@@ -1,12 +1,11 @@
 import "./App.css";
-
-import MyTitle from "./components/MyTitle";
+import PokemonCard from "./components/Pokemoncard";
 
 function App() {
 	return (
-		<section>
-			<MyTitle />
-		</section>
+		<div>
+			<PokemonCard />
+		</div>
 	);
 }
 
